@@ -1,0 +1,92 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  z-index: 999;
+}
+header .boxes {
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+header .boxes .logo a {
+  text-decoration: none;
+  font-family: "Poppins", sans-serif;
+  font-size: 40px;
+  font-weight: 900;
+}
+header .boxes ul {
+  list-style: none;
+  display: flex;
+}
+header .boxes ul li:nth-child(2) {
+  position: relative;
+}
+header .boxes ul li:nth-child(2):hover ul {
+  opacity: 1;
+  visibility: visible;
+}
+header .boxes ul li:nth-child(2) ul {
+  width: 310px;
+  min-height: 200px;
+  background-color: grey;
+  position: absolute;
+  flex-direction: column;
+  align-items: flex-start;
+  opacity: 0;
+  visibility: hidden;
+}
+header .boxes ul li a {
+  text-decoration: none;
+  padding: 25px 20px;
+  display: inline-block;
+  position: relative;
+  text-transform: uppercase;
+}
+header .boxes ul li a span {
+  position: absolute;
+  font-size: 8px;
+  top: 18px;
+  left: 36px;
+}
+
+#sectionOne {
+  background-image: url(https://inspirothemes.com/polo/homepages/bakery/slider/slide2.jpg);
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+}
+#sectionOne .boxText {
+  position: absolute;
+  top: 30%;
+  left: 30%;
+  transform: translate(-50, -50);
+  text-align: center;
+}
+#sectionOne .boxText img {
+  width: 550px;
+}
+#sectionOne .boxText p {
+  color: white;
+}
+#sectionOne .boxText a {
+  text-decoration: none;
+  color: white;
+  border: 1px solid white;
+  padding: 8px 9px;
+  display: inline-block;
+  margin-top: 30px;
+  border-radius: 5px;
+  font-size: x-small;
+}
+#sectionOne .boxText a:hover {
+  background-color: aliceblue;
+  color: black;
+}/*# sourceMappingURL=style.css.map */

@@ -1,0 +1,110 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    position: fixed;
+    width: 100%;
+    z-index: 999;
+
+    .boxes {
+
+        width: 100%;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        .logo {
+            a {
+                text-decoration: none;
+                font-family: "Poppins", sans-serif;
+                font-size: 40px;
+                font-weight: 900;
+
+            }
+        }
+
+        ul {
+            list-style: none;
+            display: flex;
+        
+
+            li {
+                &:nth-child(2) {
+                    position: relative;
+                    &:hover{
+                       ul{
+                        opacity: 1;
+                        visibility: visible;
+                       }
+                    }         
+                        
+ul{
+    width: 310px;
+    min-height: 200px;
+   background-color: grey;
+    position: absolute;
+    flex-direction: column;
+align-items: flex-start;
+opacity: 0;
+       visibility: hidden;
+}
+                }
+                a {
+                    text-decoration: none;
+                    padding: 25px 20px;
+                    display: inline-block;
+                    position: relative;
+                    text-transform: uppercase;
+
+                    span {
+                        position: absolute;
+font-size:8px;
+
+                        top: 18px;
+                        left: 36px;
+                    }
+                }
+            }
+        }
+    }
+
+}
+    #sectionOne{
+        background-image: url(https://inspirothemes.com/polo/homepages/bakery/slider/slide2.jpg);
+        height: 100vh;
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        position: relative;
+        .boxText{
+            position: absolute;
+            top: 30%;
+            left: 30%;
+            transform: translate(-50,-50);
+            text-align: center;
+            img{
+width: 550px;
+            }
+            p{
+                color: white;
+            }
+            a{
+                text-decoration: none;
+                color: white;
+                border: 1px solid white;
+                padding: 8px 9px;
+                display: inline-block;
+                margin-top: 30px;
+                border-radius: 5px;
+               font-size: x-small;
+               &:hover{
+                background-color: aliceblue;
+                color: black;
+               }
+            }
+        }
+    }
